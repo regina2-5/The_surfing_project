@@ -1,223 +1,166 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Surfing Project cloning</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container">
-        <a class="navbar-brand" href="#">The Surfing Project</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="#">Accueil</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Le programme</a>
-            </li>
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle"
-                href="#"
-                role="button"
-                data-bs-toggle="dropdown"
-              >
-                Nos prochaines sessions
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">Session 1</a></li>
-                <li><a class="dropdown-item" href="#">Session 2</a></li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <header
-      class="bg-dark text-white text-center py-5"
-      style="
-        background-image: url('images/surfers.jpg');
-        background-size: cover;
-        background-position: center;
-      "
-    >
-      <div class="container">
-        <h1 class="display-4">Partez à l'aventure</h1>
-        <p class="lead">Découvrez notre école de surf en peer-learning</p>
-        <a href="#" class="btn btn-primary m-2"
-          >Je m'inscris à la prochaine session</a
-        >
-        <a href="#" class="btn btn-secondary m-2">Je découvre le programme</a>
-      </div>
-    </header>
+<title>The Surfing Project</title>
 
-    <section class="py-5 text-center">
-      <div class="container">
-        <h2 class="mb-5">The Surfing Project en 3 points</h2>
-        <div class="row">
-          <!-- Colonne 1 -->
-          <div class="col-md-4">
-            <div class="mb-3">
-              <i class="fas fa-money-bill-wave fa-3x"></i>
-            </div>
-            <h5>Pas chère</h5>
-            <p>
-              Donec sed odio dui. Etiam porta sem malesuada magna mollis
-              euismod.
-            </p>
-          </div>
-          <!-- Colonne 2 -->
-          <div class="col-md-4">
-            <div class="mb-3">
-              <i class="fas fa-couch fa-3x"></i>
-            </div>
-            <h5>Relax</h5>
-            <p>
-              Duis mollis, est non commodo luctus, nisi erat porttitor ligula,
-              eget lacinia odio sem nec elit.
-            </p>
-          </div>
-          <!-- Colonne 3 -->
-          <div class="col-md-4">
-            <div class="mb-3">
-              <i class="fas fa-users fa-3x"></i>
-            </div>
-            <h5>La communauté</h5>
-            <p>
-              Donec sed odio dui. Cras justo odio, dapibus ac facilisis in,
-              egestas eget quam.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <section class="py-5 bg-light text-center">
-      <div class="container">
-        <h2 class="mb-5">Témoignages</h2>
-        <div class="row">
-          <!-- Témoignage 1 -->
-          <div class="col-md-6 mb-4">
-            <div class="card">
-              <img
-                src="images/surfing.jpg"
-                class="card-img-top"
-                alt="Surfing"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Surfing's not a sport, it's a way of life, it's no hobby. It’s
-                  a way of looking at that wave and saying, “Hey bud, let’s
-                  party!”
-                </p>
-                <small class="text-muted">Jeff, Avril 2019</small>
-              </div>
-            </div>
-          </div>
-          <!-- Témoignage 2 -->
-          <div class="col-md-6 mb-4">
-            <div class="card">
-              <img
-                src="images/Surf-Vans.jpg"
-                height="305"
-                class="card-img-top"
-                alt="Surf van"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Grâce à TSP je fais le tour du monde avec mon van et fais du
-                  surf ! Si l’expérience était à refaire je le referais plein de
-                  fois.
-                </p>
-                <small class="text-muted">Jean-Michel, Octobre 2018</small>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <section class="py-5 text-center">
-      <div class="container">
-        <h2 class="mb-5">Prix</h2>
-        <div class="row">
-          <!-- Offre 1 : Semaine d'essai -->
-          <div class="col-md-4 mb-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">Semaine d'essai</h5>
-                <h6 class="card-subtitle mb-2 text-dark">0€</h6>
-                <p class="card-text">
-                  1 semaine à Bali pour découvrir si le surf et le peer-learning
-                  sont faits pour vous.
-                </p>
-                <a href="#" class="btn btn-outline-primary">S'inscrire</a>
-              </div>
-            </div>
-          </div>
-          <!-- Offre 2 : Early Bird -->
-          <div class="col-md-4 mb-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">Early Bird</h5>
-                <h6 class="card-subtitle mb-2 text-dark">15€</h6>
-                <p class="card-text">
-                  Réservez tôt et profitez de 12 semaines complètes à Bali à
-                  prix réduit.
-                </p>
-                <a href="#" class="btn btn-primary">S'inscrire</a>
-              </div>
-            </div>
-          </div>
-          <!-- Offre 3 : Paiement en 3 fois -->
-          <div class="col-md-4 mb-4">
-            <div class="card h-100">
-              <div class="card-body">
-                <h5 class="card-title">Paiement en 3 fois</h5>
-                <h6 class="card-subtitle mb-2 text-dark">7€/mois</h6>
-                <p class="card-text">
-                  Payez en plusieurs fois pour un accès complet de 12 semaines à
-                  Bali.
-                </p>
-                <a href="#" class="btn btn-primary">S'inscrire</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<style>
+.hero{
+    background:url("https://images.unsplash.com/photo-1517699418036-fb5d179fef0c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c3VyZmluZ3xlbnwwfHwwfHx8MA%3D%3D") center/cover no-repeat;
+    height:60vh;
+    color:rgb(247, 243, 243);
+}
+</style>
 
-    <footer class="bg-white text-muted text-start py-4 border-top">
-      <div class="container">
-        <p class="mb-0">&copy; Bootstrap, et The Surfing Project</p>
-      </div>
-    </footer>
+</head>
+<body >
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-      crossorigin="anonymous"
-    ></script>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+<div class="container">
+<a class="navbar-brand" href="#">The Surfing Project</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+   menu<span class="navbar-toggler-icon"> </span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Accueil</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Programme</a></li>
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+    Nos prochaines sessions
+  </a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Session été 2026</a></li>
+    <li><a class="dropdown-item" href="#">Session automne 2026</a></li>
+    <li><a class="dropdown-item" href="#">Session hiver 2026</a></li>
+  </ul>
+</li>
+</ul>
+</div>
+</div></nav>
+
+<!-- HERO IMAGE -->
+<section class="hero d-flex align-items-center text-center">
+<div class="container">
+<h1>Partez à l'aventure</h1>
+<p>Découvrez notre école de surf en peer-learning</p>
+<button class="btn btn-primary">Je m'inscris à la prochaine session</button>
+<button class="btn btn-secondary m-2">Je découvre le programme</button>
+</div>
+</section>
+
+<!-- 3 POINTS -->
+<section class="container text-center py-5">
+    <h2 class="mb-5">The Surfing Project en 3 points</h2>
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<i class="fas fa-money-bill-wave fa-3x"></i>
+<h4>Pas chère</h4>
+<p>Accès à des cours de surf à un prix abordable.</p>
+</div>
+
+<div class="col-md-4 mb-4">
+<i class="fas fa-couch fa-3x"></i>
+<h4>Relax</h4>
+<p>Profitez d'une expérience de surf relaxante.</p>
+</div>
+
+<div class="col-md-4 mb-4">
+<i class="fas fa-users fa-3x"></i>
+<h4>La communauté</h4>
+<p>Rejoignez une communauté de surfeurs passionnés.</p>
+</div>
+
+</div>
+</section>
+
+<!-- TEMOIGNAGES -->
+<section class="container py-5">
+<h2 class="text-center mb-4">Témoignages</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+<div class="card">
+<img src="images/surfers.jpg" class="card-img-top" alt="Marie">
+<div class="card-body">
+<p class="card-text">"Super expérience !"</p>
+<small class="text-muted">Jeff, Avril 2019</small>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 mb-3">
+<div class="card">
+<img src="images/Surf-Vans.jpg" class="card-img-top" alt="Anna">
+<div class="card-body">
+<p class="card-text">"Je recommande !"</p>
+<small class="text-muted">Jean-Michel, Octobre 2018</small>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PRIX -->
+<section class="container py-5">
+<h2 class="text-center mb-4">Prix</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<div class="card text-center">
+<div class="card-body">
+<h5>Semaine d'essai</h5>
+<h3>0Fcfa</h3>
+<p>Pendant une semaine</p>
+<button class="btn btn-outline-primary">S'inscrire</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-center">
+<div class="card-body">
+<h5>Early Bird</h5>
+<h3>15000Fcfa</h3>
+<p>Pendant 12 semaines</p>
+<button class="btn btn-primary">S'inscrire</button>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card text-center">
+<div class="card-body">
+<h5>En trois mois</h5>
+<h3>7500Fcfa/mois</h3>
+<p>Pendant 12 semaines</p>
+<button class="btn btn-primary">S'inscrire</button>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer class="bg-light text-center py-4">
+<p class="mb-0">&copy;Bootstrap, et The Surfing Project</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
   </body>
 </html>
